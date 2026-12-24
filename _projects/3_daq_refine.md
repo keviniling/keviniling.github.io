@@ -3,7 +3,7 @@ layout: page
 title: DAQ-Refine
 description: Public web service for cryo-EM protein model refinement
 img: 
-importance: 3
+importance: 4
 category: research
 related_publications: false
 ---

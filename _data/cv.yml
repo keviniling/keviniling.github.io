@@ -57,9 +57,11 @@ cv:
         start_date: 2026
         end_date: 2026
         highlights:
+          - Took part in the pipeline discussions and carried out all of the benchmarking.
           - Built a Python/SLURM benchmarking pipeline for CryoASTRA and seven baselines across 103 test cases, with resumable execution, validated result caching, and input/code provenance tracking.
           - Standardized prediction-to-reference matching and coverage-aware metrics for incomplete outputs; implemented matched-target comparisons and bootstrap confidence intervals to quantify performance differences.
           - Evaluated five generated samples per input; benchmark results showed a mean TM-score of 0.972 and 92.5% atom-placement accuracy within 3 Å across 101 protein-containing targets, with a statistically significant TM-score gain of 0.117 over CryoAtom2.
+          - Co-first-author paper accepted at ICLR 2027.
 
       - company: Kihara Lab, Purdue University
         position: "Lead Developer — Distance-AF Multimer: Constraint-Guided Protein Complex Modeling"
