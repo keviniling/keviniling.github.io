@@ -17,8 +17,8 @@ Constraint-guided protein complex modeling: a per-target, test-time optimization
 
 - Implemented per-target test-time optimization to adapt pretrained model predictions to user-supplied geometric constraints without retraining the underlying model
 - Designed a coarse-to-fine optimization strategy to improve convergence from inaccurate initial predictions and reduce structural artifacts
-- Built a PyTorch optimization workflow supporting structures with 50,000+ atoms, parallelizing independent target optimizations across GPUs
-- Evaluated on 27 challenging multimer targets, 8 peptide complexes, and 6 assemblies with 5+ chains; achieved lower coordinate error (RMSD) than Chai-1, Protenix, and AlphaLink2 on 22/26, 19/27, and 26/27 benchmark targets, respectively
+- Built a PyTorch optimization workflow that fits complexes of up to 3,000 residues on a single 24 GB GPU, parallelizing independent target optimizations across GPUs
+- Evaluated on 27 challenging multimer targets, 6 peptide complexes, and 5 assemblies with 5+ chains; achieved lower coordinate error (RMSD) than Chai-1, Protenix, and AlphaLink2 on 22/26, 19/27, and 26/27 benchmark targets, respectively
 - Conducted ablations across 11 complexes with 0–30 distance constraints and uncertainty of ±2.5 Å and ±5 Å; retained acceptable docking accuracy on 8/11 targets under both uncertainty settings
 
 ### Publications

@@ -16,10 +16,10 @@ Generative modeling for RNA complexes: a Transformer-based RNA structure model e
 ### Key Contributions
 
 - Extended a Transformer-based RNA structure model from single-chain to multi-chain prediction, integrating a diffusion module to generate multiple candidate 3D structures
-- Built a data-curation and teacher-inference pipeline, running inference on approximately 20,000 RNA complexes; integrated multiple data sources, corrected inconsistent labels and identifiers, and applied confidence-based filtering for training
+- Built a data-curation and teacher-inference pipeline, starting from approximately 20,000 candidate RNA complexes; integrated multiple data sources, corrected inconsistent labels and identifiers, and filtered teacher outputs by confidence and local geometry for training
 - Ran matched training ablations using 8 NVIDIA A100 80GB GPUs across 4 nodes to evaluate diffusion-decoder stability
 - Enabled training crops of approximately 1,000 tokens by integrating NVIDIA cuEquivariance and a memory-efficient diffusion implementation
-- Benchmarked AlphaFold3 and Boltz-2 on RNA complexes to compare prediction accuracy and characterize model limitations
+- Benchmarked Protenix and Boltz-2 on RNA complexes to compare prediction accuracy and characterize model limitations
 
 ### Technologies
 
